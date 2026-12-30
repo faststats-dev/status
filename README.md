@@ -1,3 +1,7 @@
+>[!IMPORTANT]
+> This status page is no longer in use because of frequent false detections and because it provided little value to us overall. 
+> It will be replaced with a proper status solution in the future.
+
 # [📈 Live Status](https://status.faststats.dev): <!--live status--> **🟧 Partial outage**
 
 <!--start: status pages-->
